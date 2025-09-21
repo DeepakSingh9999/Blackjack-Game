@@ -14,12 +14,13 @@ A simple, interactive, and fun web-based Blackjack game built using **HTML**, **
 
 ---
 
-## 🎮 Live Link
+## 🎮 Live Link:
 
+https://blackjack-game-livid.vercel.app/
 
 ---
 
-## 📊 Demo
+## 📊 Demo:
 
 <img width="1913" height="1076" alt="Image" src="https://github.com/user-attachments/assets/6650033d-bd14-4404-bc91-a691a9f926a3" />
 
@@ -28,5 +29,3 @@ A simple, interactive, and fun web-based Blackjack game built using **HTML**, **
 <img width="1920" height="1081" alt="Image" src="https://github.com/user-attachments/assets/59c7c363-87cd-4d37-a334-58cd2c1e4488" />
 
 ---
-
-## Whether you're a beginner or a seasoned Blackjack player, this game will help you practice your strategy and improve your gameplay skills.
